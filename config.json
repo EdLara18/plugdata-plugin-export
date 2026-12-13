@@ -11,7 +11,7 @@
       "Standalone"
     ],
     "type": "instrument",
-    "version": "1.0.0",
+    "version": "1.0.4",
     "enable_gem": false,
     "enable_sfizz": false,
     "enable_ffmpeg": false
